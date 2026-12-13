@@ -7,6 +7,8 @@ Cette page sert uniquement à télécharger le programme et ses fichiers. Elle n
 
 Version actuelle : **1.5.1**. Cliquez sur un fichier pour le télécharger.
 
+**La version 1.5.1 est une mise à jour obligatoire** : installez-la d'abord sur le poste principal (le PC serveur), puis sur les autres postes.
+
 | Fichier | Contenu |
 |---|---|
 | **[el-hakim-pro-setup.exe](https://github.com/yacami/el-hakim-pro-releases/releases/latest/download/el-hakim-pro-setup.exe)** | Programme d'installation (première installation ou mise à jour) |
